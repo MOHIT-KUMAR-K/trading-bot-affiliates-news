@@ -1,0 +1,5 @@
+{
+  "workspace_url": "https://<your-databricks-workspace>",
+  "cluster_id": "<cluster-id>",
+  "dlt_pipeline_name": "affiliate_news_pipeline"
+}

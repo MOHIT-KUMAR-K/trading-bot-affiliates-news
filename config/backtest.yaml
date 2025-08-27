@@ -1,0 +1,5 @@
+signals_path: data/signals.parquet
+returns_path: data/returns.parquet
+max_position_size: 0.02
+daily_turnover_limit: 0.1
+cash_buffer: 0.01

@@ -1,0 +1,8 @@
+CREATE CONSTRAINT company_id IF NOT EXISTS
+FOR (c:Company) REQUIRE c.company_id IS UNIQUE;
+
+CREATE CONSTRAINT article_id IF NOT EXISTS
+FOR (a:Article) REQUIRE a.article_id IS UNIQUE;
+
+CREATE CONSTRAINT event_id IF NOT EXISTS
+FOR (e:Event) REQUIRE e.event_id IS UNIQUE;
